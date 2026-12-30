@@ -1,0 +1,8 @@
+{
+  "input_epsilon": 1.3388613078852587,
+  "matched_q": "5/4",
+  "max_abs_error": 1.1102230246251565e-16,
+  "probabilities": 18018,
+  "radius_checks": 3002,
+  "reference": "rbajaj5/kemeny-dp-posets@28a1b9866726456a3c55ad949a449e3a0d841278"
+}

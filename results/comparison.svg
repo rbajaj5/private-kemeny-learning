@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="412" viewBox="0 0 900 412">
+<title>How often does the private ranking put the highest-return policy first?</title>
+<rect width="900" height="412" fill="#fafbfc" rx="12"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#152d3b">
+<text x="28" y="39" fill="#152d3b" font-size="23" font-weight="700" text-anchor="start">Probability the private ranking puts the best policy first</text>
+<text x="28" y="68" fill="#152d3b" font-size="16" font-weight="400" text-anchor="start">15 synthetic voters  ·  16 panels each  ·  ε ≈ 0.961  ·  2,048 paired trials</text>
+<rect x="28" y="91" width="14" height="14" rx="2" fill="#036b73"/>
+<text x="50" y="104" fill="#036b73" font-size="16" font-weight="700" text-anchor="start">Rank total reward</text>
+<rect x="248" y="91" width="14" height="14" rx="2" fill="#9d4720"/>
+<text x="270" y="104" fill="#9d4720" font-size="16" font-weight="700" text-anchor="start">Average panel ranks</text>
+<text x="28" y="142" fill="#152d3b" font-size="14" font-weight="700" text-anchor="start">False alarm per check</text>
+<text x="245.0" y="142" fill="#48606e" font-size="14" font-weight="400" text-anchor="middle">0%</text>
+<path d="M245.0 151v218" stroke="#d2dce2" />
+<text x="375.0" y="142" fill="#48606e" font-size="14" font-weight="400" text-anchor="middle">25%</text>
+<path d="M375.0 151v218" stroke="#d2dce2" />
+<text x="505.0" y="142" fill="#48606e" font-size="14" font-weight="400" text-anchor="middle">50%</text>
+<path d="M505.0 151v218" stroke="#d2dce2" />
+<text x="635.0" y="142" fill="#48606e" font-size="14" font-weight="400" text-anchor="middle">75%</text>
+<path d="M635.0 151v218" stroke="#d2dce2" />
+<text x="765.0" y="142" fill="#48606e" font-size="14" font-weight="400" text-anchor="middle">100%</text>
+<path d="M765.0 151v218" stroke="#d2dce2" />
+<text x="28" y="179" fill="#152d3b" font-size="18" font-weight="700" text-anchor="start">0.100%</text>
+<text x="28" y="202" fill="#152d3b" font-size="15" font-weight="400" text-anchor="start">Hybrid best</text>
+<rect x="245" y="163" width="508.572" height="17" rx="2" fill="#036b73"/>
+<text x="861" y="178" fill="#036b73" font-size="16" font-weight="700" text-anchor="end">97.80%</text>
+<rect x="245" y="188" width="5.277" height="17" rx="2" fill="#9d4720"/>
+<text x="861" y="203" fill="#9d4720" font-size="16" font-weight="700" text-anchor="end">1.01%</text>
+<text x="28" y="255" fill="#152d3b" font-size="18" font-weight="700" text-anchor="start">0.035%</text>
+<text x="28" y="278" fill="#152d3b" font-size="15" font-weight="400" text-anchor="start">Local sensing best</text>
+<rect x="245" y="239" width="203.175" height="17" rx="2" fill="#036b73"/>
+<text x="861" y="254" fill="#036b73" font-size="16" font-weight="700" text-anchor="end">39.07%</text>
+<rect x="245" y="264" width="515.728" height="17" rx="2" fill="#9d4720"/>
+<text x="861" y="279" fill="#9d4720" font-size="16" font-weight="700" text-anchor="end">99.18%</text>
+<text x="28" y="331" fill="#152d3b" font-size="18" font-weight="700" text-anchor="start">0.010%</text>
+<text x="28" y="354" fill="#152d3b" font-size="15" font-weight="400" text-anchor="start">Local sensing best</text>
+<rect x="245" y="315" width="474.321" height="17" rx="2" fill="#036b73"/>
+<text x="861" y="330" fill="#036b73" font-size="16" font-weight="700" text-anchor="end">91.22%</text>
+<rect x="245" y="340" width="515.732" height="17" rx="2" fill="#9d4720"/>
+<text x="861" y="355" fill="#9d4720" font-size="16" font-weight="700" text-anchor="end">99.18%</text>
+<text x="28" y="393" fill="#405565" font-size="15" font-weight="400" text-anchor="start">Best means highest expected reward under the sensor model. Both rules see the same panels.</text>
+</g></svg>

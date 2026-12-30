@@ -1,0 +1,22 @@
+[
+  {
+    "additions": 1365,
+    "ballot_types": 13,
+    "directional_inequalities": 16380,
+    "items": 3,
+    "profiles": 560,
+    "q": "169/144",
+    "ratio_cap": "23298085122481/8916100448256",
+    "through": 3
+  },
+  {
+    "additions": 5700,
+    "ballot_types": 75,
+    "directional_inequalities": 273600,
+    "items": 4,
+    "profiles": 2926,
+    "q": "13/12",
+    "ratio_cap": "23298085122481/8916100448256",
+    "through": 2
+  }
+]

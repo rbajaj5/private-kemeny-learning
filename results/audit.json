@@ -1,0 +1,41 @@
+{
+  "additions": 10296,
+  "directional_inequalities": 123552,
+  "max_ratio": "2933975336844050205849504201281/793852211147454470540666310656",
+  "profiles": 3003,
+  "q": "25/16",
+  "radius_counts": {
+    "0": 771,
+    "1": 840,
+    "2": 756,
+    "3": 270,
+    "4": 240,
+    "5": 60,
+    "6": 54,
+    "7": 6,
+    "8": 6
+  },
+  "ranking_probabilities": 18018,
+  "ratio_cap": "15625/4096",
+  "witness": {
+    "added": [
+      0,
+      1,
+      2
+    ],
+    "counts_lexicographic": [
+      7,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "larger_probability": "before",
+    "output": [
+      2,
+      1,
+      0
+    ]
+  }
+}
